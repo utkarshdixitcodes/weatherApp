@@ -1,0 +1,101 @@
+.App {
+  font-style: italic;
+  // color: ;
+  margin: 0 auto;
+  width: 500px;
+  text-align: center;
+  background-color: white;
+}
+
+.hero-line{
+  font-size: 20px;
+  font-style: italic;
+  color: white;
+  // : 100px;
+}
+
+.city-time{
+  color: black;
+  font-size: 24px;
+}
+
+.weather-container{
+  margin: 0 auto ; 
+  width: 500px;
+  padding: 20px;
+  // height : 800px;
+  background-color: lightblue;
+  border-radius: 20px;
+}
+
+
+.search-bar-button-container{
+  margin: 20px;
+  display: flex;
+  justify-content: space-between;
+
+
+}
+
+.search-input{
+  font-size: 20px;
+  font-style: italic;
+  height: 40px;
+  width: 80%;
+  border-radius: 10px;
+  padding-left: 20px;
+
+  &::placeholder{
+      // padding-left: 20px ;
+  }
+
+}
+.search-button{
+  height: 40px;
+  width: 40px
+  // width: 50%;
+}
+
+.weather-details-container{
+  display: flex;
+  // justify-content: space-around;
+  align-items: center;
+}
+
+.weather-icon{ 
+  height: 150px;
+  width: 150px;
+}
+.temp-details{
+  color : black;
+  font-size: 21px;
+ 
+}
+
+.sun-time-container{
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  
+}
+
+.sun-item{
+  display: flex;
+  align-items: center;
+}
+
+.sun-image{
+  height: 70px;
+  width: 70px;
+}
+
+.sun-text{
+  font-size: 14px;
+  color: black;
+}
+
+.error-text{
+  color: darkred;
+  font-size: 28px;
+}
